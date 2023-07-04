@@ -1,6 +1,7 @@
 # Innovation
 One innovative and secure feature in web development is the utilization of a PHP command to create an admin. There is not a regitration page. This feature allows developers to easily create an administrative user with specific privileges and access rights. It enhances security by enforcing controlled access to sensitive areas of a website or application. To create an admin, run `php artisan make:admin your_email your_password`. Keep in mind that the password must be a strong password. As an admin you can also register new users.
-- When cloning this repository, make sure to run: All the pre-configuartion like, `composer install`, `cp .env.example .env`... including `npm install` and `npm run dev`in the root folder.
+
+When cloning this repository, make sure to run: All the pre-configuartion like, `composer install`, `cp .env.example .env`... including `npm install` and `npm run dev`in the root folder.
 
 ## Why a PHP artisan command
 * To keep framework integration: Laravel is a popular PHP framework known for its robust security features. By using the built-in "php artisan" command, developers can leverage the framework's security mechanisms and best practices, ensuring a higher level of protection for the admin account.
