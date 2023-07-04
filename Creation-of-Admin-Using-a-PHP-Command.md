@@ -16,7 +16,7 @@ I used the following page as a source to make the implementation: https://medium
 ![image](https://github.com/anafaraco01/security4/assets/112822443/51f38d6a-275d-4bde-be93-8cfebc8f0a60)
 4. Now, we just need to create a function that will handle this command! For this, I will explain this function by sections. First, assign the values submitted in the command to the variables:
 ![image](https://github.com/anafaraco01/security4/assets/112822443/215bff2b-ea6e-41db-883e-80fb8c41f13a)
-5. Then, we validate the provided email:
+5. Then, we validate the provided email, to prevent users from submitting invalid data:
 ![image](https://github.com/anafaraco01/security4/assets/112822443/890dcbd6-1dc8-4229-bb9a-4d6a638abdbc)
 6. Then, we check if the email has not been used before. If it is not an existing user, then we validate the password:
 ![image](https://github.com/anafaraco01/security4/assets/112822443/e50ee94d-c712-48f5-b758-15a1bc423995)
