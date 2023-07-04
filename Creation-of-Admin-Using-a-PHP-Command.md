@@ -10,6 +10,7 @@ When cloning this repository, make sure to run: All the pre-configuartion like, 
 
 ## How to implement it
 I used the following page as a source to make the implementation: https://medium.com/@ntimyeboah/how-to-write-an-artisan-command-in-laravel-to-register-a-super-admin-6005df661f73
+Also, my classmate Clint guided me.
 
 1. Project Setup: Create one folder called 'Commands' under the 'Console' Folder. Then create a file called 'CreateAdmin.php'
 2. Create a protected signature for the php artisan command. In this case, if the user does not provide an email or password, he will be assigned default credentials:
